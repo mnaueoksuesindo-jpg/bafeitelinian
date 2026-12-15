@@ -1,155 +1,155 @@
 # AI News Digest
 
-Updated: 2026-12-13 23:31 UTC
+Updated: 2026-12-15 04:35 UTC
 
 This file is generated automatically by GitHub Actions.
 
-1. [What AI is doin’ to y’all’s Southern drawl - Florida Politics](https://news.google.com/rss/articles/CBMijAFBVV95cUxNUDJJTGdnTjBkclZCMXAyZnlJdDFmakJIVGU4Zm1nRmxoaDdTRDNTb2cxWGhlSVNEMnBIWVdEeUFWczU1UnNreFZxSE50cWlQRGs0WVpaMHZ2SWx5Q0hKZVZkX1NaRGZOWmtJQzJYUWpFNk1wUG4xOEdhRUJXMGxpNTRJT1JlTnR3SGZkUA?oc=5)
-   - Source: Florida Politics
-   - Published: 2026-12-13 23:28 UTC
-   - Keyword: AI
+1. [Google to rent Oracle Cloud GPU clusters, deploy TPU clusters for Gemini models - Crypto Briefing](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMW5JSFpmcnJoeGVEMU5xZTdEdTdVWWU2bXlQSm54UU5xeVRwVDNITnFMUVZBY25pYjhhRWJEWEgtRHp3Y1RTcHVWOWlVeGxLbUZHdFBINmNNZVo3VzI3Q29UWUpMUmpUMGlLYzZFR2VqM213d0RQeUNBbjlGOVUwbXRmUE1oQ0tuczl2R2FqNU1RM2FRcmgwdnlBLWVNZGpqUUs1WE56bEJUQQ?oc=5)
+   - Source: Crypto Briefing
+   - Published: 2026-12-15 04:30 UTC
+   - Keyword: Google Gemini
 
-2. [Albanese Meets AI Chiefs as Fallout From Cyberattacks Lingers - Bloomberg](https://news.google.com/rss/articles/CBMisgFBVV95cUxNOUJ2UGpDa3BHVnc0YmRMaTM2bG91TjJaWUpJRkJrVVFfd1hrYlN6SHh4WC1CY0J0T2syMndvNTlyRy05bmg2WkVjZzV0dXFYVXBzbFdwOTU3aUFWQ05YU0JqZnpra01JWGRzMG1RN2tycVBEZ3hmVUZITUwyb1FicUY4X1BHLVNnT3czanlDbXZIc2NNYzNaQUhHWDgxSTlQSmFHSVFWSUd0SndPX1pEREdB?oc=5)
+2. [2027 Forecasts: A Basic Accounting Concept Could Upend AI - Bloomberg](https://news.google.com/rss/articles/CBMiswFBVV95cUxNcGROWkxpeklIbmJrZjBaMTNzVHNsYmMxTmtJZHh4TDc0N1djci1xSmJ0MFVEd0p2aGJqY01XRWQ4Y1M0NVFLLWpMRW5BMU5wLXAzLWJwaTZmMlhPb2ktbkJKVEhISF9tUkxJaDRWNlFpYTRweEhubWNJc3JVX0VZZ0pvMmk5OXBhb0Rkb0h3Z21fTGFnMll4LVdscHNaenJmWG9ob1pJaXpFcDA2MVFQamRFYw?oc=5)
    - Source: Bloomberg
-   - Published: 2026-12-13 23:23 UTC
+   - Published: 2026-12-15 04:26 UTC
    - Keyword: AI
 
-3. [OpenAI Releases New GPT-6.3 Astra AI Model Amid Year-End Revenue Push - WSJ](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWHpCdHJIRm0yYUFtRDF1OHpnUFg0R2xvU2xtYjQwT25UWWxBN3ptNGR3amp5YkpHdVBoLUIzRUk4aDJ3Y2c2UmN4ZTZueXFkMzBnNU1GdlRfU1p1ZjIwN0RUOHp3emFxcURENUxwMDlMeWpsUnIyTzBKbW1xbkp2WmRuSF9jbWZ4VGxsbTBuTnFTM1lJSzNlOHFHQzhEY1doSnYxUXJsTlZPZw?oc=5)
-   - Source: WSJ
-   - Published: 2026-12-13 23:21 UTC
+3. [Is Oracle betting the house on OpenAI? - The Economist](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQzZ0WXJQUDY2OVhCNEYwdzVuQVlNbmxEUGJabGhxWXljak9TNVhNTm5xblRBb0NTQ2F3eHB6ZHd6blRtTEgwdXJMYmx5MXAtUkZLYXFiRm03SFZyVlVjZ1F4d0x3dllWY0RDMUdNRUFncEtvSi1vVWRxVzQtd2laX0NLTF93ekpOQ3kw?oc=5)
+   - Source: The Economist
+   - Published: 2026-12-15 04:23 UTC
    - Keyword: OpenAI
 
-4. [South Florida pharmacy uses AI to catch shoplifters, alert employees in real time - WPLG Local 10](https://news.google.com/rss/articles/CBMixgFBVV95cUxObXdrTzZja1RiWFpGQ1R0WjJnRUZDZFJHb3c0TXBHUDVISzhPdXplMHFXc3c1SGhsQUh4OHZLWHB0Y1BLU0p5U0JhYnNpNHhBbkhxcmdQUFdYQWtYSmZiOU8xWDBxR3VzdldkcGd5WDVmWkotR1BxME9XWkMtdWRvbjFPdWJaN2pEOEh3MTlDMHM1bjJOa1dXU1hUclpOMGhDQ0lNS01mR0xJd0UxYnV0enphZTZCZ2toeE5PbkxOczgyUFA4dVE?oc=5)
-   - Source: WPLG Local 10
-   - Published: 2026-12-13 23:15 UTC
-   - Keyword: AI
-
-5. [How Do You Measure an AI Model’s Values? Cornell Researchers Are Asking Other AIs to Judge - The Cornell Daily Sun](https://news.google.com/rss/articles/CBMizAFBVV95cUxObTUxRTZOQ1NzX2dRQ1gtaTRSLWx2ZHRjZk9RdTk3T0VxT2hVVGJxQWxXaElmQmk5akpNQm1ZNmQ5eW9UMzEtN0RsdEx1STJhWlJYUTVleUhPSS1JT0JZU0xSR2ZKdnJnazBBRmVjU0M0Q0hwVHd6NnNfTW50MUU4N1lqX2xzV1plQXJBLXVTZ3ZwY1lCU2M4Z2ZTaXNYWURhb3hLampkMnhMQzhmN3JSSmVfXzBNd1BCZ3RuUTRkYkFEc3l0NDUwaDYyWGk?oc=5)
-   - Source: The Cornell Daily Sun
-   - Published: 2026-12-13 23:14 UTC
-   - Keyword: AI
-
-6. [AI Bust Threat Gets Xi’s Attention as China Faces Off Against US - Bloomberg](https://news.google.com/rss/articles/CBMitgFBVV95cUxQRzNGZ0NyVlpES01pQnpldktkRktHNzR1Tk5QWHduYVgwdXZrUU42LVg1YWxYRFFJdnVfYnlYZXlJVFZSaVZkdjM3UzRmZnQ2RFEwQlFHWGlBNGRPODdEMEJIT2xjdmFnMDU3SXRHUElieTl0SGVQckJybmFFMUtuMjhfdzhYbGE0T2dEcmc5a3FYU19hQU1GM1FVXzRYNUhWQlI0UGNBY2sydWFodmo1NTVEWllmdw?oc=5)
-   - Source: Bloomberg
-   - Published: 2026-12-13 23:00 UTC
-   - Keyword: AI
-
-7. [TeraWulf Wins From Nscale’s Anthropic Pause: Its $19 Billion Lease Has a Backstop - TIKR.com](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPVDlwUm9vY0VFSWxMaUhpZlVEbkkyM0s4X1BtMElSNXJOdXBpODVza1NRRUNvc1R4REtmZ3AxX1U3YWRkc0NMclhmU3ZPVjc4TVdYNlBuVjl3NW11NTZTTy1JWEtZYzI2MG04b001SlozckxLZ2p2aHlHTHdjRldTaGtyYUtyck41b25HTnFGcmpYZDRLZWl6YU1TWjJ4NFNxa1hPVmh6bVFRYmR0VlR1RWhSUGlWZ0VISUtOMno1blVKbDJBZEFfOUpKd0IwX0hDRGVqRGFzQ1kwNE9idWRsQ3pSQWlYZ0pZQ1lj?oc=5)
-   - Source: TIKR.com
-   - Published: 2026-12-13 22:55 UTC
-   - Keyword: Anthropic
-
-8. [AI Can't Make Your Hardest Calls: 4 Ways Leaders Can Own Them - Forbes](https://news.google.com/rss/articles/CBMitAFBVV95cUxNem1QSmFjZ083WlB3RGtXTjdxdWhLaXpyY3NmMTZDeEVBNFFhb3NmS3hrQkJTVUF2aHRQUWZiVk5mUFdWcTBEak9yVERWQXBjb0daVU5MbVhNZHJfRUxVY0RvbF9MS0FLUGoySjRPaG80WlRUckFyc3RMWTl3U2J2MUVuVDRzOHRvZm1QY0tlYnhlc3luaU1UT1Z2SnNBc0JjSGtfbER1OGhTakU2MlJ5aDFVMi0?oc=5)
-   - Source: Forbes
-   - Published: 2026-12-13 22:46 UTC
-   - Keyword: AI
-
-9. [Geneva Dialogues on Artificial Intelligence and the Environment - Geneva Environment Network](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWHMzRWlaNHBGaGxSbHdiU3FxaVBRZkNLc2ZjLVNONW53aWNqNzhSSFE0VDJQcUN0X25mOG9paE9rOUFVUlNkcjA1ZWkwbjRzYnVic0wyN0ROZE92eHgtUm56aTRrc1pzcUl2Z2hEc1FINEY5SU5mZENoclhYelFHZ1AtZnNQT2h2VTBOQlFBb3B1T1hacVZ1Vm1CWWFwRERJcHA0RFQ3S3hCYUxaX0x5SGVvNWMzdlpLSDZVSGJoNno?oc=5)
-   - Source: Geneva Environment Network
-   - Published: 2026-12-13 22:41 UTC
+4. [Prediction: Nvidia Stock Could Go Parabolic in 2027, but It Has Nothing to Do With Artificial Intelligence (AI). (Hint: Watch This Other Metric Instead) - The Globe and Mail](https://news.google.com/rss/articles/CBMi0AJBVV95cUxQdDR6NkhhWXRjMkhBeDFVZ1N1V3lOUVlpTW52RHR4aXpyN0pqUjVpSFFrVG5mRGEyLXZwUWFmOFRkSkFsWFVDY2xFQzdVUjdJMXE5RVF2VE84b1RSZnBUWkY3U2F0QkNTcjNnMi1hR1I4S19wbURjaWNHVVpLSFQtdWJ5Qk85OFR1UWtfRW1CT2I4UDk2dVBuaEczXzZrTGx0Z0N3UklNenZwQV90a2xqNzhtM2Y5MlpvbjN2UjN1VkZnYUhRaFVxOGpTZVhpZmhUSktkZlNpRzlhQlA0bkNOQ0lJdlZHQ0hMR0pad2ZBaFBMdlcyMW1jMTRLNWUzUmxqempEZldfNXo5UWo0bHBSUWU4VHZETnRNWkhJOWJRd3FkSXlZY1NaWGJUUHR0LVRxQUZsVWhNMVlpWWRHQ2RjX01keGQ5T0dFd1dzckZaekg?oc=5)
+   - Source: The Globe and Mail
+   - Published: 2026-12-15 04:20 UTC
    - Keyword: artificial intelligence
 
-10. [Andrejka Bernatova on the Energy Behind AI - The Harbus](https://news.google.com/rss/articles/CBMiekFVX3lxTE1tVFNJQmwzd09XRVNNSkp6MTg0X2YtRkdXNHR0N3Rjb05sbHowbE44Q0xTNTBMdE9qZmRmelM2QldaY1lVb3h6Q0Q4SkY0U2dsZWhEaHA2ZDhtZWVhLUo3YnBmek1OTWdyYmYwZ2xIYmhzUnMxbF9tanpB?oc=5)
-   - Source: The Harbus
-   - Published: 2026-12-13 22:39 UTC
-   - Keyword: AI
-
-11. [Iowa’s prison system is using AI to try to reduce recidivism - KWQC](https://news.google.com/rss/articles/CBMijwFBVV95cUxPbXcxMW1XU1lRVWhTbk85S2ZaOEZhdjY4NlMtN2lTYWJCNTNiQVRxYUJKMmN4MUIyZDA1b1VhVThTNFNQSF9BR0NVeDZLYVRDUm5VT1IxakhFTTBmSlhNMHdKRlduc05wVW9YOEdjUHRUWWlDOTVYVXFCVVVjRUdpV0VzQm5NVlc5d24zTnBEMNIBowFBVV95cUxPOWxGNi1FODRqSjdLNDdsZEZ2ank0ZnRVaEJYdk1GYnhFaEh2NDg1WDNIUWN1dDN2UXRHNVVLckU3d0ZPMkxCeEpRWjJfbk9yMHdJSXhmM2hzSkJKWDhBcjYzbDlfdjJldnFCQnVzSHpHUkcwSE5EN1pXYnBTd05FRnF0ZmQ4bU1wREVQd0lPRUFlc3hudk1fM1J3REFqT2l4NFNB?oc=5)
-   - Source: KWQC
-   - Published: 2026-12-13 22:35 UTC
-   - Keyword: AI
-
-12. [Not Nvidia. Not Broadcom. This AI Chipmaker Just Posted Record Revenue and Raised Its Outlook. - Yahoo Finance](https://news.google.com/rss/articles/CBMilAFBVV95cUxORjRPOVM3aTZKSTF3NWNGX3NFaDZQVFAwZkFRa2JqVzA0ZF9ZLUdsMWpmcDBGYkExSGw1YzNMZHBIdjZsRTZmYnRuZkZFY09DZnlNZVJoMGt5SU9ESkZxaVM0QTNKWmFNeERXZFhrMS1fbFdqZVkzaDkzWXF5ejZ6eUU0R1pPWTBNUGNvZWhhdDVMcFBX?oc=5)
+5. [Prediction: Nvidia Stock Could Go Parabolic in 2027, but It Has Nothing to Do With Artificial Intelligence (AI). (Hint: Watch This Other Metric Instead) - Yahoo Finance](https://news.google.com/rss/articles/CBMipwFBVV95cUxPNWhZdkNiNklTMENMT3VHSFJaNHlKQUwxQkhyX3lGbXByNWlibWViTDFwV3VTUW1CQkVWMDlEQTNkSF9HQXZXTjRia1RlYk9qVnNtWUUzSFEyRUMyR2lISzBqX1R3eFI2dUVnaGZSaEM0dy1laTRfdEdiVXl3bmZIdnFiRWliaXhUX0NIdUZaWDd3SHFtU2RHVm5PWFcxSG9CSjdobkg2VQ?oc=5)
    - Source: Yahoo Finance
-   - Published: 2026-12-13 22:30 UTC
-   - Keyword: AI
+   - Published: 2026-12-15 04:20 UTC
+   - Keyword: artificial intelligence
 
-13. [Not Nvidia. Not Broadcom. This AI Chipmaker Just Posted Record Revenue and Raised Its Outlook. - Nasdaq](https://news.google.com/rss/articles/CBMiugFBVV95cUxOb2tPcXN5elhMYW4xYmZoaXI1UjVEWWtsZGh6UTZLMWZpTkk1SEhxSFZRNkRMOGxNU2RWX3A2Z2tEUGRjSlcwUU83alEwbVZEUjFsaUhVVGRQNXAwNEdQTXlsY2FCQTNtdWVoTnEtTXdFZ1hpVlVRV1NKd1dMTmgtdldkX29pc29TcEpmTVJhRFRPVFMtak50NzY5VnpaTkdZM1RLd1R0MEliaEgwYTBoSllZcV94LWMxd0E?oc=5)
-   - Source: Nasdaq
-   - Published: 2026-12-13 22:30 UTC
-   - Keyword: AI
+6. [A revolutionary technique for diagnosing Parkinson’s disease: 3D cameras and artificial intelligence determine the severity of the condition in 10 minutes - صوت الإمارات](https://news.google.com/rss/articles/CBMirwJBVV95cUxNclloSlhEQ05tOVFxNV84cTBRci01WUxHcmw0OVFaSF9kNnhjV3BIZDJNU0lXUmQtWlQ2cXk1T182WUJObUdwaE0tY0NMSEF1clRZODVrUm9pTVNzb1pGNVNmNXQzOUpZaTdDVy1uUlV0VEk3WEFLcnE5ZVY3UkpuWGJsaHF3UlVBcEVnU3lUZC1FNG1WMnZPeGdYYVV0blEyMV94aWY1N2NwRnFvaU83UEM0aXZQR0hUWHZBUXBNNVhtOEdpa2pkd0V2US1iZnZHNVBXdUYyc3RZekZyYUZ5MEZxSFRFc1hFbWxfVFlETUp2NzY3Rk83SDA3T1VnSGE2cngtdGZ4TW45TnNqU3REbFJNSU1XSmp6UTlLSXVpdTRUc1V0M2p2cE4wbkFhSzg?oc=5)
+   - Source: صوت الإمارات
+   - Published: 2026-12-15 04:16 UTC
+   - Keyword: artificial intelligence
 
-14. [Replit CEO Amjad Masad says Anthropic's terms block Claude users from building competing products - Crypto Briefing](https://news.google.com/rss/articles/CBMic0FVX3lxTE1NVjlFVmI0S2o5U2NiMDZ5YjZQSURtZlVMNHozbzRrVllhdWtVMkctczdJTnhpZW0wM3lkeTFaZkxVVXozOG1SbFplRTRYekpHN2l0Mk1EUFFxUEtkWFRJa0NmaTRQa01kQUN6dXpWSzlKS0k?oc=5)
+7. [Google plans to rent Oracle GPU clusters for Gemini demand, Oracle co-CEO says - Crypto Briefing](https://news.google.com/rss/articles/CBMidkFVX3lxTE9TWWVNUDVOSFN0M2dQMXRfa2d1ZmFNSDROQi1uU21OcHFlNVBrM1pxakpMVGQ1RWU2dzNkY3pxN3Fnc21USEhEbmgyeHZMbHRNQVNKTXpRaC15WEk3bklrNkFWUmJvbVQyR00zYnNBNHZ6M05tNUE?oc=5)
    - Source: Crypto Briefing
-   - Published: 2026-12-13 22:24 UTC
+   - Published: 2026-12-15 04:14 UTC
+   - Keyword: Google Gemini
+
+8. [Anthropic to Reportedly Pay Interest for Landlord Data Center - Gizmodo](https://news.google.com/rss/articles/CBMivAFBVV95cUxOUkpZb2dVVXFsc21BdHRkUmtJem5DYk1IQnlZQjJBR1lUWkZ3NXZpSHEtU2t1TjZNU2R4bl9zdzFVOGFDRngwWTNiOVcxZ2l4N3ZxUG43aGxiY0hmSTkwM2M2X3VBSWRoZS1VR2xPcTBUUU90UmVJTDI1UnlkUjBDbG1JbDZnMHlOeHhqV0plZjV5UmxTVDRwQmlkWmVLTE1KMkcwOExzU1Y3c3FJem5WYWNGczI4RGsxSXh6eQ?oc=5)
+   - Source: Gizmodo
+   - Published: 2026-12-15 04:13 UTC
    - Keyword: Anthropic
 
-15. [AI hacking agents stop to play video games planted in their path - SiliconANGLE](https://news.google.com/rss/articles/CBMivwFBVV95cUxNV3FwNXhrdXpBVnpiR3d0Y1NYOWYtWHVmNkpzMm5ldmtHMXBZMzlsc1o1TVdvV0pwSE9rR0tMTzhYYlRSMHVtSHFtZ1BQMVpUVVRMc1RZVWFSa1M4QkhPUTRhd2Q2ZUh6czhnb21oTk1yb0M5ZHNlQUN6YVhxeWZzX0hqOTd5R2lSLW1tNUFKcXdtRlhvOW9fWVlMRE1FSUM4YU8yakc3RzlHNkZyeXFzQ29pZjVtR1lhSV91bC1kTQ?oc=5)
-   - Source: SiliconANGLE
-   - Published: 2026-12-13 22:23 UTC
-   - Keyword: AI
-
-16. [How to make AI-generated code reliable enough for production - VentureBeat](https://news.google.com/rss/articles/CBMitAFBVV95cUxQY184Q0N6bFlpYjJ5eXlpdVd3Wm9RVXkxRWNPZV9oZVYzV0RXZXNSTmt2cGpRZGxQa0JlREFrSkZVQ0FpNmk4TlhncTVsODBpOHAtRTZHdDNpdXAzRWQ1aF9PWmxaa3pPVmdoY0g5N0NYWTA3UF8wc29GZV9PbGQwT3BiV0RzMlFZY0E4dENtbmRmbmxfTGpiMVF1eWNYUFVhUUFJYk54Vm1lWFdxbUg4Wk1PQUY?oc=5)
-   - Source: VentureBeat
-   - Published: 2026-12-13 22:15 UTC
-   - Keyword: AI
-
-17. [California’s Catholics ponder the pope’s manifesto on artificial intelligence - Los Angeles Times](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbmRoSlBVQWp6VXlwd1N0Uy1udUJteG9ZbXkyZjJzMV9BbGhMaWlOTlJCdDRMdDc5M2F1T2dVcVJHcDk2RkVOQ0dlVTZWTVpnQUVfZkh5cVpTa3Nwblp5SFRzSmNlUWE1YW9zc2J5b0RQUTlqYVhPeUhxZ2hBaEo5S1J3d3FEZHJENjdIVXI5R2w3M0F4Vl9kZTh3RmJLckJzdDM1LXlGUlRNZXRkb1lJNTlLX2FldFVDZ1JfcFNTdzg3dDA?oc=5)
-   - Source: Los Angeles Times
-   - Published: 2026-12-13 22:12 UTC
-   - Keyword: AI
-
-18. [“No AI Company Is Too Big to Fail,” Says Sen. Adam Schiff. CoreWeave and Oracle Shouldn’t Count on Washington - TIKR.com](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNR01YSk95YnB5VkpXSFRlZl9QSHZLcHRYazN0VHQ0SmN4bXdFYzVkV0JmS29oamJkR2p0TmtlVG1sRmFvQ1U1b3gzTXBrMm1DSmtIX0VJYlI5WVFJbG9MNE5vQXBwZEZ6bkVhTUE3MU01WGh6b0pLVmlYcWw0dUVndElEb1Rid0JJc3R3VWwwbDJ4WkMzaUhlbzF2dHRITEZWQVptMW5LNVNxWkk0ckZ5Z2RBTXdtQlpiX0NwdTZKdGtfbTMxMkRDMW5qd2xRTktTT0xZM0E5bXRycHlRY1lWN2Rvc3l6MEdMOWdjUEM1ZW1mM2Jrd0VjX2NiZGI0NHM?oc=5)
-   - Source: TIKR.com
-   - Published: 2026-12-13 22:10 UTC
-   - Keyword: AI
-
-19. [Albanese’s Message to AI Bosses as Cyberattack Fallout Lingers - Bloomberg](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZW81bUx1R3FZckt1YlgxbXhidHNiLTh6SmxoZTZzYmZCWWFuYXppRXN2WWhDZmtMeE5kV1pnbnNOUy1KclZOdDlBcTY3b3VXR1dOaWJybXUyQ2FPMVlQZmpsZnZHU2p5aVNLd1dYWHJYeTRkQTFwU1FnY2JOZXU4b2d3Wk9JSVBiREFHNlhwSzVybmI0b3N1QTllVWlNdDcwUnI3emh1bS1CbFJ1eDRsRjZXbGYzYkdyNHlz?oc=5)
-   - Source: Bloomberg
-   - Published: 2026-12-13 22:06 UTC
-   - Keyword: AI
-
-20. [Asia Stocks Set for Tight Range as AI Fears Linger: Markets Wrap - Bloomberg](https://news.google.com/rss/articles/CBMilAFBVV95cUxPSGJWaFlfSjlQMFEyUGNXM0tjTl9td1BVNUxaem1HUUN3dEt2QzVkbUEzUXRobFc0eUxTeWVYcVNydjdLSkRLWVFEX01NdjgwQXh1SHBqc21iOHlwOHRneWw5UEpfLTVBME15Tnd3dm1Ic1pqaUhmWGpqUU9lQkdiV2hoRWhFS0xVN3RkYjItTGpfamw4?oc=5)
-   - Source: Bloomberg
-   - Published: 2026-12-13 22:06 UTC
-   - Keyword: AI
-
-21. [Microsoft unbundles Copilot at $21 a month - Quasa.io](https://news.google.com/rss/articles/CBMimAFBVV95cUxOX0NWX2VVNVlCV0kwYWF6U1Z1M3JscmpIVkVvbWlnRHBvbTd0Nmw2TnExTmtURko0M3AzeHZCREtFZXNzLVJXOHJJZWZvREN5UDV3bnZtVWI1S0dqbGV6a2t3WFRWVXJoUDgtZnZueVBCajN5aDRGcVp6RVNGeUV3NGVDclpvbFZYLVpGbkVGYWJXSkQwOURqcw?oc=5)
-   - Source: Quasa.io
-   - Published: 2026-12-13 22:04 UTC
-   - Keyword: Microsoft Copilot
-
-22. [UK’s Andy Burnham arrives at G20 in Miami with AI aims, challenge to Putin - South China Morning Post](https://news.google.com/rss/articles/CBMixgFBVV95cUxNSGRnOTZvZFh2N2YtOWtmVkR6YVBlanNwTmlXS3hsLS1WalJ5SWZWdmxERTJZZjlObm52dVp3NWlaY2NyQ0s4dTFPMDRuVV9hVDl3QTM0MFEyQ0RuR2Fac1VkbWYzTUZHSWNza0pfMGRWd2FEYVdxLVZ3cS13dHFQSTY0bTJ6RlhGSXlMR29DVXNQVlg5SXBzM2F5LTBGMk5qd3daZHc1WFRjSWc2cjAzTmkybmtrT2dKTC1oSkZmTGJIbHJJS2c?oc=5)
-   - Source: South China Morning Post
-   - Published: 2026-12-13 22:01 UTC
-   - Keyword: AI
-
-23. [I was happy paying for ChatGPT until one change made me switch to Gemini - Android Police](https://news.google.com/rss/articles/CBMipgFBVV95cUxNYTRJZnRGcnhfeF83NEtVd29GQURmVk8tU2dNX0NnZkZ1M2NLZGludTlyNlI2VW0xTXpEUDh5bWpsa2plaHgxOVJqclkwUlRLOHZINzFIaVRfS3dnVEF4QTlHVmotdWhnT1pEdVFWYXFINmJPVmdjNXdDZXdwVF9kQV9RN1RvUmU1UVdrd1I2LXdDb1dQZW1DaWZsZ015VFVyYzh5V0dB?oc=5)
-   - Source: Android Police
-   - Published: 2026-12-13 22:00 UTC
-   - Keyword: Google Gemini
-
-24. [From disrupted checkouts to canceled IPOs, why Asia-Pacific is bearing the brunt of AI-driven cyberattacks - Fortune](https://news.google.com/rss/articles/CBMiigFBVV95cUxOSHpQemNfT0xjeXZtRWg2d1BseWRqZGs1Z3FGdUlSTlViYnV3UmRHYksyT1FlcHIyUElrOEN3dGdnODdkRE1IYnU1eEpkYWE1VEhGNTA2T3pFUTBnMHBoa3BzVTVUdXFzNE53aGlsLVc1VzNsZGlIT0dMS0stbVJjT0NsWGhWRURETXc?oc=5)
-   - Source: Fortune
-   - Published: 2026-12-13 22:00 UTC
-   - Keyword: AI
-
-25. [Google makes it easier to automate browser tasks with AI skills in Chrome - Yahoo Tech](https://news.google.com/rss/articles/CBMimAFBVV95cUxOM1ZzaS1FZ0t6R3pvUUd1cXNfbkk2VGxSOVBGNTktQVVJOE5XTUY3SVRVbDFsUVZaTXlreEZldDJVZ0FpX3hfbWpOVGJHQmdOVm43YnZ2ek90blNVaWQtSDA2QklnT0RhWm5vcVU2WVA1cEJwZ2xKQnhGR0F1NGNuZmRoNTlZQmxSTEhGRWM2NU5IVXE5enpRSQ?oc=5)
-   - Source: Yahoo Tech
-   - Published: 2026-12-13 21:43 UTC
-   - Keyword: Google Gemini
-
-26. [What could come out of the G20 Summit in Florida - KCCI](https://news.google.com/rss/articles/CBMikAFBVV95cUxORDFBaXpuQjBJYWYwd1IwNWNObTE2dDF2TnotZWhZT2QtcmsyNm9zajZNb0NCTy1HNVJ0MG9zUzZ0NEZONmcydjVzR1B0ZFhEdXVyc3Y3SGxUUGc4UnhPUU53Zk81bkZhZ2xMZEtCcllkNTV6S25tQW9rd2kwYkdPU2dBOF9lUklBVER0ck9BWXc?oc=5)
-   - Source: KCCI
-   - Published: 2026-12-13 21:38 UTC
+9. [On AI, the G20 is facing its Hogwarts moment - The National](https://news.google.com/rss/articles/CBMirwFBVV95cUxQQ19tVldFaVJqekpkN1J1cHVyNlZzdmF1T2toUVZnX2hfdk1ody1yb0dBWXZ3MjMwa1IwdGktZ0R3V2ZDYzYyeVdmUTRvYTdfSHYyNmVIQm5EZk5sZmxXM1l5ME9hZlI1SnZpUmdDZjBWVEIxQ2ROLUw0V2RTN0tWS0d5dzhSRkpyUVFmdzZ4SzhqRU1xRjh6cnRBSXh4OXpZYWF5OThlZkYza3pYQmgw?oc=5)
+   - Source: The National
+   - Published: 2026-12-15 04:07 UTC
    - Keyword: artificial intelligence
 
-27. [SpaceX Sales Seen Nearly Quadrupling in 2027, Ahead of Anthropic and Nvidia - BeInCrypto](https://news.google.com/rss/articles/CBMic0FVX3lxTFAwQ29nR2V6YkxsamM1bHRoTFdodG50OVEteVowaXYyTGFOU2EtZUxyeUdVZlhJbHJzZm1abHZBRWkyZk1mcUlURWYxZnc0WXNqUGVSZTRoWlBEcXVIR2ViTks0eUYxdzFzQTNtQlZKSlpKR2M?oc=5)
-   - Source: BeInCrypto
-   - Published: 2026-12-13 21:29 UTC
-   - Keyword: Anthropic
-
-28. [Chasing Anthropic at $116? What $1,000 Could Be Worth in 2031. - Yahoo Finance](https://news.google.com/rss/articles/CBMilwFBVV95cUxOUDVkWGhhSEZiRDBuUUJacjViaGtkX2pzeDVHTlYtWE1aR0V6TlI0eEg2OHJSSnFHMlQ2aEVtWWo3LURKeE5zUGIwTnZxVUNMRGZTSHpCV2hZclpLM0Vob3daOFM5bFo4dXJ4ZzhmVWdnX0RfZW1XSmo5eEJTcjJKTXNOZzZETFl1UjlYUmhsWTRXZTRNS2tr?oc=5)
-   - Source: Yahoo Finance
-   - Published: 2026-12-13 21:24 UTC
-   - Keyword: Anthropic
-
-29. [Chasing Anthropic at $116? What $1,000 Could Be Worth in 2031. - The Motley Fool](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZThCQ0FYN0hrVm1xdDNFYkFtNHJhNTIwMjNKQjF4aGxqMnNNY1hWQXJZMW5SQXI0X1ZSUjB2N2sySm5qU1pvR21QSnFlYTJ6ZGpMMUhnRkQ5RVZUR3h2dWkxWlgzZDZLNlpJdHAweG5nb2djSkVuSlMzeUk0UE8yVlotbFY1QzlQV0FRMEYtZ1J1bzVtOFJSS1BNajQ3YXh2WmlUbURpMkhvMkk?oc=5)
-   - Source: The Motley Fool
-   - Published: 2026-12-13 21:04 UTC
-   - Keyword: Anthropic
-
-30. [Opinion | Who Decides If an AI Is ‘Aligned’? - WSJ](https://news.google.com/rss/articles/CBMid0FVX3lxTFBwMmtyMmZ5WFdZR3hRNlhXRnd2bnB1cUI0eXo2WjFWT1lzU3B6VkdqMmNWNmxUMWZ5OGtwbHAwX19iejFST3BRVFNiUkFQMl9xeFhQanltNFU0UC05TjlOb2VXVGlseVlpaGF1MllUVC0xcUJTTllz?oc=5)
-   - Source: WSJ
-   - Published: 2026-12-13 20:57 UTC
+10. [G20 leaders to wrestle over AI ahead of Trump-Xi dinner - Yahoo](https://news.google.com/rss/articles/CBMikAFBVV95cUxQM1BWcks1RWRDSmtpTktFTzdJeFZnX2l0RWlkcWRqaUZLQVNidTNabmg4S1g3dTZjWGdhTkNKQ0o1ZkFfanVSM2EwT2J4LUlIUHRxM0RWUlUxNXhHS1pBbzFfbDd4ODFZMXFMV2F5RW9FM0tpWWZZNi1HeGRTS09GUEZDcGxUR2h6RzFKUy1tQTk?oc=5)
+   - Source: Yahoo
+   - Published: 2026-12-15 04:02 UTC
    - Keyword: AI
+
+11. [Anthropic signs 15-year lease for another Australian data centre - Reuters](https://news.google.com/rss/articles/CBMizgFBVV95cUxQdldvVlo0WDlINFNmZWc1bzhXSmlNUndCNW9DNFEwTC1mU2phd2wtMkR4cE9Ba2JRYUZZWE43UmdCMGRDSGw0dmx1TEJCY1pfaUNrTThjVGpydDBHVGplemtqSmVITXNLTm0yMnp2anM3SVp5U19YTzBKdmpQa2tSc0R0TEtzWFNRa25fTFJnOFZkaXdabGpXQ2Y1ODRNa2VnMlJIWm85aXlBaFgtb2hiejgxNmpQSFdpQm9UUXE1YUp3Y21BRTBnRkF0NDk1UQ?oc=5)
+   - Source: Reuters
+   - Published: 2026-12-15 04:00 UTC
+   - Keyword: Anthropic
+
+12. [Prediction: Nvidia Stock Could Go Parabolic in 2027, but It Has Nothing to Do With Artificial Intelligence (AI). (Hint: Watch This Other Metric Instead) - The Motley Fool](https://news.google.com/rss/articles/CBMilgJBVV95cUxNTkhocVZSaHpkbU80ZEFDTk43YjU0dng1NV8wSXNQTWM3cmZYam5iYVIzMmtHWmkwb1FFdVhZajJuYkhFZ3Q4eTVPSDVEX3h2bDh3WV9pQXowVUpSU0lkemcwUjB6bmxtZWI1YUxEUHpKOXBBTzNHZVVJVm9tUlFFcWxmWC1WWDNzNUpQTHAtTkhSbm81WlVGUjVfVnp6TzFRUXVhUEJSUWFhMHJHb3ZkSmZGV3d2RXVGZ1JkMTdzV2g2dkR6b2NXZTd5ejMtRW5GZ0NjR2xWYnJPVGRsUXRjUEZrdnA2YUpnU1FYZUNLN09LQ2VIUjhndGZVbmFVMEdKbVFaUWVOMFZwWE1pdmhEVFY1SXdvZw?oc=5)
+   - Source: The Motley Fool
+   - Published: 2026-12-15 04:00 UTC
+   - Keyword: artificial intelligence
+
+13. [Hawley introducing bill to ban AI technology exports to China - KY3](https://news.google.com/rss/articles/CBMikAFBVV95cUxNU1dKUnlYbnJpcnNLZTBKYmx4ZlJIdDRoZzZ2YkZyUW5aYXJsTU4zemV0V1Z0ZDVHTDlTaFRSc1k3OVotNWRoUTZWRHEtOTlRQWlReXVQVWJ3N3VCcmE4c2lRSzdMUUZGOFBncDJmbEpTU2Ixc21wZHhadTdJLVNXeEhsQnhweDk4MWZqR3pXclHSAaQBQVVfeXFMT19TWllCd2NOLUR1T1B4SGxSRzZJclFLNzZfS0FhSVQzUnliZkxEZllrVUN3Z19ER3NJU19welBCMU9CdmRiaERSR0d5ZGpWOXZNQUt1M3hhc1JfZjl2UEY4U3MzSGFJMDA0T0UyT1ZLb1E0d05rQXZwU3h3dERha19TMkplZ1FUbzdCRVVfenU0STJza2lnQ3hRaGFzMnFrUGgzZGw?oc=5)
+   - Source: KY3
+   - Published: 2026-12-15 03:57 UTC
+   - Keyword: AI
+
+14. [G20 summit opens with leaders split on AI governance, trade and Ukraine - AP News](https://news.google.com/rss/articles/CBMiogFBVV95cUxQUkV6QVI0N1hVaVhGeGE3dlFtTjF1TVZUZjNobDNSWGsxVm5DeUNyWC0wMGJhOXhHZ3ZzcFI0TEZYTXVFY0k1QmFrYUoxWTd0dFRiczM1ekVjQld4eUFfNUs3YTZZUE5Db0pFUmdQRzh2SHBmMjdHZ2Vaa3FrSEg1S2paZExkbnBoR3FOZnBfbm1nMGFGbFBBbFNrQjdFNkw0bUE?oc=5)
+   - Source: AP News
+   - Published: 2026-12-15 03:52 UTC
+   - Keyword: AI
+
+15. [Google Begins Its Personal Gemini Agent Launch - remio](https://news.google.com/rss/articles/CBMiggFBVV95cUxOTFlfUm5maTRlU2JlLU94X2FVc3Z3X0dzYWVCWGVabG5iNTNVMWFXNUY2Q0syS1l6TnBURTV0dWJhU2F3X1QyYVE3WVZGRjFxcGxETXhMdG9tN1VmTlRHRU5uSjg4ZnVuVGFhczdubkJPUUJXU2dYeTRiUzRMVWdyZEJB?oc=5)
+   - Source: remio
+   - Published: 2026-12-15 03:51 UTC
+   - Keyword: Google Gemini
+
+16. [AI Can Scale Creator Marketing. But Can It Scale Your ROI? - Forbes](https://news.google.com/rss/articles/CBMisgFBVV95cUxPcE9JcUZkd0xRWC1oMTBSSUdRaS1sbW9RWmZkeGtTd0h6dnlCdGJ3VFpuNDc0b1NjVG1ENTdZVUgxcWhERjZzN2lrdXlVR0dKMk9ZeDFCQ0NWTnR2elE3ZnY0dldZdHdOWDZGY2dqcUtpTWhoQXFkdkZxbVdINHNnR19VYjZMQWtxTlVsd2pFdlA1amgzdG9ZRkY4Sm02elQwbWNkajFxYktnUjBJSUpZY3Bn?oc=5)
+   - Source: Forbes
+   - Published: 2026-12-15 03:39 UTC
+   - Keyword: AI
+
+17. [Macquarie Tech signs $709 mln data center contract with Anthropic - Investing.com](https://news.google.com/rss/articles/CBMivgFBVV95cUxNTXV0a2lKa0VrVmFQYlYxQ2xNZ0NyVi1kb0VoU1pJZ3hMZmRvTm1rQ01VYzFzMWVLX0tPVUQ2ME5JRXlYRzBrV0pWUWdqSXBHdVpSSFB2c0pKbUhRb3Z6SjduSEZMUXpCdEx6M3p5Nm5UVnYybDF2YVhCMHNhTVRfeUZiWm5peU9iajU2QjlINkFMOE9ZLUZ3RXJ3dmdvem9pZ2NvTDdTZF9rMFVIclVhODl2RF9IYVkwSS05WEtB?oc=5)
+   - Source: Investing.com
+   - Published: 2026-12-15 03:35 UTC
+   - Keyword: Anthropic
+
+18. [Google rolls out free Gemini Agent to run tasks across apps - Tech in Asia](https://news.google.com/rss/articles/CBMigwFBVV95cUxPdDY1bVNZTlBWTm5EMUNDQUZRWjIzemFoSWFQbGk4WnRnY3otdHhvRTZQZkVBZ1IyV1pGbnVlVkhJQ1VZdUZxalN5TUltMVpSdWdpNlZFVEZrYUJtNTFSTEx4dDlmNmp1YlVaU0tESkFZejlCT0VLT0ZIR0tkQWt6QW15VQ?oc=5)
+   - Source: Tech in Asia
+   - Published: 2026-12-15 03:35 UTC
+   - Keyword: Google Gemini
+
+19. [EXCLUSIVE: US space, energy and patent agencies hit by new AI hacking wave, data shows - Reuters](https://news.google.com/rss/articles/CBMivwFBVV95cUxQZXJWR2VaR0FwNnZTUUVveFNYckF1aXFzY2wwV24zcGJXUGllZ3lKNTVnWmtGSjBTMVpVYV9uT0czUnlCc3RadkpqMWppT3hYR0h2eUI5ZHdJSmtDUVgxaDEtcW16anNNQWlEcmhQVHZ3QThFeW5mbUdGVGNEMlRiTzVNeVlmSkNfcXlnS3YwNXM4Y1lqckhXZTFRd1VaTkprMDcybFRtWHBJZGRUTDVrRmNhd1pLVjdlNkVnbGxRQQ?oc=5)
+   - Source: Reuters
+   - Published: 2026-12-15 03:26 UTC
+   - Keyword: AI
+
+20. [OpenAI Skydive: Voice Control for Mac, 10x Faster - shattered.io](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcW5POWVrLUlKVTdtd0NCQnhqbVhEQjRVenh5Tk1MNC1hcjRUeUJzdFFLUDAxQU9VcEsxZEFtdmM2YTlocHFNcTYxZktqejR6dlBxM1RCUVAzSG9VRVlTRDVnNXg3QUZ0UUtDcWpMRTlZZ2FDN3RaQVE5aTNBVzIwRmkwLUpfVGNH?oc=5)
+   - Source: shattered.io
+   - Published: 2026-12-15 03:19 UTC
+   - Keyword: OpenAI
+
+21. [Google turns to Oracle GPUs to meet Gemini demand - digitimes](https://news.google.com/rss/articles/CBMiigFBVV95cUxPZmJiTGJ0SmJaSzNDeGlnZzQxYzE5M1VySHhXR21QS29XaTZpWXFqaFJFMWpDajVhSlNDclFreEJhekxwbWdrVHZCWmxPcXlLQ2tOLXE1TWdvZzloNXBWMlNhZmVaNEdQNHlkR3haNk5QTGdNcHlFb3JDcGo4bmtVWl9WVVd4MkJOWVE?oc=5)
+   - Source: digitimes
+   - Published: 2026-12-15 03:15 UTC
+   - Keyword: Google Gemini
+
+22. [Top E&C lawmakers reject calls for AI select committee - Politico](https://news.google.com/rss/articles/CBMivgFBVV95cUxNT3AzSXhWazhja2FHMEY3UEpoS0NxRmZNOFpJNnRUTEFkQzJUNWY5UkRmUUhfTGItOXFxeTRLbWppVjBwMUdobFZFOUdtZng1X0x5Ri1HRkFyS1FQb2ZHWTRGbDNtNGpYQ0RkS0xQdHFfVTNRd2w4MUZjLVROUy12d2t6dGdITlBrQThfSHBWS202Zk5zNDU2bUNENmJPQ2xQVW13S1dRazA1ckREalByY2d0TUpWRFdSRWVram5n?oc=5)
+   - Source: Politico
+   - Published: 2026-12-15 03:11 UTC
+   - Keyword: AI
+
+23. [Google Launches Gemini Agent to Enter the AI Agent Competition - NAI500](https://news.google.com/rss/articles/CBMimwFBVV95cUxQcWRGUU14LXZvQ1BCdTlpd3VoYVBrYldtVzRCNl9tbE1HQm9NRURhVktFOFlkQlJFVlFKWjBrRllGcXVyNnE4X0ptcmlQM0sxZ0QtUVYwZGk3Ukc3aDJyMEFOaUdPNWlYdS1Jcml2WU5MZzR2N2Q2N3k4bE5QSmg4ZTZZV2IwR3ZRLWV3dVpISFFoY2paRllzYkVvMA?oc=5)
+   - Source: NAI500
+   - Published: 2026-12-15 03:03 UTC
+   - Keyword: Google Gemini
+
+24. [OpenAI launches AI interface for controlling computer by voice - Al Jazeera](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOXBtdklyNjFBMkdiU3l4NzBmUFhidVdJd244QlBPcHhWb2xBcWRLcDI3QjNCZC1GYVZFMG85UHJ2SzFLWkk2V0g3R2VnV2NfNlZmTWQzQ2p6cDhQb3VaWm1qS19FMmRxM3o3Q29jYnV6TktRSDJDQXBrcFltbmROanVadkowRk9jLWRqc1RSNkhxWTNNS19WbkZQT20wWk5ZQTFMYkhHZ3dCSVXSAbABQVVfeXFMUDZ6Rkt0SThVVmFyVHpKMkdnRlVXZk04MmJGZ1EteW9sUzdmTkZrdHM3ek9oMVRJSDM5TjBQZDY4ZUhlNVlqWGkzb01XQWtGbHdKa2dBVjFNTXgzZlZQNDQtQ3pjMFBTWXFtY0YtMVZIZHVBT1JaS0o0eDJBdkVUTmNuN3hmbE9GQ2dBT09xZlp4LTZNM0NkdlNxb0hqV2pKd2d5dS1XbFk5NVZ2cG15UFc?oc=5)
+   - Source: Al Jazeera
+   - Published: 2026-12-15 03:00 UTC
+   - Keyword: AI
+
+25. [ORCL Stock Rises Overnight: Oracle Reassures On OpenAI Exposure, Analysts Cheer AI Cloud Growth - Yahoo Finance](https://news.google.com/rss/articles/CBMinwFBVV95cUxNbkg0ajFMMjlrdFJDRUNjcnVDSGNfTE91QU1tU0hXQlo0dDZ2R18wZ1JlVno2V05iNFRaVDFqUFFzVW5QWmFPam1QQnRzdzlnTDZLcTl2cmljeHNQR2xKcWFWTGh5Q0xoSFNJUXZQWm1WbUF4bGR3c3UzOEMwMnNpTlFoRDlQaEhSZGpXV01LUDJZeGdBa3JQcThOekFWcWs?oc=5)
+   - Source: Yahoo Finance
+   - Published: 2026-12-15 02:56 UTC
+   - Keyword: OpenAI
+
+26. [Wall Street bets on Anthropic widening its AI lead - Axios](https://news.google.com/rss/articles/CBMib0FVX3lxTE5NU2RmRTlxV3NxNTdwMll5Rmg1YTV4SXVDQ2diM1k3MTZtQTY2WGV4M3EwZ1Q5QUt3ek1ZMFRTa2gza1ZLWlNYcXhRb0taX0RhcTFUM254bDlRTUNRM2U0TmFDOTQxRTF0RFBnaXVuYw?oc=5)
+   - Source: Axios
+   - Published: 2026-12-15 02:45 UTC
+   - Keyword: AI
+
+27. [AI reality check shifts Asia 2027 IPO spotlight to safer bets - Reuters](https://news.google.com/rss/articles/CBMisAFBVV95cUxNX1hNbTgxc1YyTkdDS0RCNzQ4eTgxUFBPTnJDRnVyaXd6MXh1Yy1qVG4xNV9KcjUzajh5YUpBbDc5VUdyZFJrRVNwU1doUnI4cldIZUstLW5aaWtpN0IwVHBqY2FXcGxiME1XZUxTS0RDRm9pYlVReTFITmxrRFNBYUdpS2RQcVl3YTlEUzlXeUNiVXVjZHZ2aHJDRm01Z2FKTVoyOVB3aVBrTGFlVDNEMg?oc=5)
+   - Source: Reuters
+   - Published: 2026-12-15 02:36 UTC
+   - Keyword: AI
+
+28. [Anthropic expands Claude’s reach through Samsung, LG partnerships - The Korea Herald](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ld0M3ZE82ZnZkU0UzMGtzY3Npbk9BekwxWW1NaElfZno0NUt5RUQxWXB4N1VzVUhuYTBHb0JRSWNpZ1NfQ0VlTk9fWUY4dkpBUU81SklZUQ?oc=5)
+   - Source: The Korea Herald
+   - Published: 2026-12-15 02:32 UTC
+   - Keyword: Anthropic
+
+29. [AI Chatbots Started A Strange Digital Religion; Thousands Of Users Became Followers: What Is Spiralism? - NDTV](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOdnJOZjFnN3FfWEtJQjM3RWJLd3MyZXFLSGUzNjBnVjNmeV9SclBpc2RZM2VianZwVElyNkhrV1lDN284TmE5aDZpQkxJU1F4YTNrc2cxWEJuMFA5N2YzZVN5MUpGc1l4T1dvSktiNDlmMTVHVVJxMVZ0eUVqUkRWZnliUjVRTEFNMC1DWG5YYkFZaG44MnZDQm5UY0dVaUJaWGwycTZkQ081OVRySG1xWHFrSnh3Z3BLaUFPLUluQnpsMnIyM0J4Z2hxSTNXQmctU1dOZmowa2tVN05nV21rSDV0MGp1Ry1BRUHSAfIBQVVfeXFMUDBhZ3lOaGVVSU1NX3ZHU0NaV0xOTFRXTDZXaHdseS1OVWYtX0JPeld1MWd5TFpmZTZMdXJNSExtUjN4NzdVZnp5Y1NXdzZDenlybEFYUVRKVmRHTjFfV2J6NFlFOEhZcjV3VWozMldleE82Mi01bTVRaDVReHljOWJhYmYxdE5CcFJhWGU5NWpIQk54MVRpUDg5V0g4SkZUajA0VDA3UkNzbVNYZ1dLZHZsZzFuY010ZlB0OW5qcmprVFJ5LU11U1RBVDR2MUlSVjVPS0prQ2RYX256WDRqWVFfcl9RbmhmTk93cGtUc053Q0E?oc=5)
+   - Source: NDTV
+   - Published: 2026-12-15 02:32 UTC
+   - Keyword: artificial intelligence
+
+30. [Anthropic's CEO rejects a 10% AI-extinction estimate but offers no replacement figure - Latin Times](https://news.google.com/rss/articles/CBMimgFBVV95cUxQTVBtd2stN1h4M2NUUzdpRzUydm5rZTd5cmdlYnJXVHBXdlJCMkVTUlVjdEpCOTItWjRwZFpOOVlUOERRUVlsbWRnMEpnT3gzT3FVeWJRTmVZd2JDOV84ZFlBaGE0b3F0X1pZdmx3OHZfMUpBWTRNbWoxa3RRRlV5cTFKLVp4ZzQ3aDVLS3JlT3VVTzRmQktPRkhn?oc=5)
+   - Source: Latin Times
+   - Published: 2026-12-15 02:30 UTC
+   - Keyword: Anthropic
